@@ -130,3 +130,7 @@ Market sentiment significantly influences both trader behavior and profitability
  Understanding these patterns can help design sentiment-aware trading strategies  
  that improves decision-making in crypto markets.
 
+
+## Author- Vishal Gaikwad
+           gaikwadvishal2226@outlook.com
+
