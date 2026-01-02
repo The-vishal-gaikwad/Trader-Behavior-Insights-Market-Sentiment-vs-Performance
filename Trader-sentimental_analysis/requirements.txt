@@ -5,7 +5,7 @@ Requirement
  1.python -m venv venv(already created)
  2-Go to the folder where it created open with terminal(now you are in terminal)- 
  source venv/bin/activate execute this.
- 2.Install- pytho3 pip install pandas matplotlib seaborn 
+ 2.Install- python3 pip install pandas matplotlib seaborn 
  3 Run- python main.py 
 4- Your project architecture should look like this 
 
