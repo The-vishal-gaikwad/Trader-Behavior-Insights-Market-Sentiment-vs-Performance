@@ -1,0 +1,30 @@
+Requirement
+1.Datasets: 1-Fear_greed_index.csv, 2-Historical_data.csv
+2-Create Virtual environment- 
+3-steps-
+ 1.python -m venv venv(already created)
+ 2-Go to the folder where it created open with terminal(now you are in terminal)- 
+ source venv/bin/activate execute this.
+ 2.Install- pytho3 pip install pandas matplotlib seaborn 
+ 3 Run- python main.py 
+4- Your project architecture should look like this 
+
+Trader-sentimental_analysis/
+│
+├── data/
+│ ├── fear_greed_index.csv
+│ └── historical_data.csv
+│
+├── src/
+│ └── insight.py
+│
+├── outputs/
+│ ├── avg_pnl_by_sentiment.png
+│ └── trade_count_by_sentiment.png
+│
+├── main.py
+├── README.md
+└── requirements.txt
+
+     
+
